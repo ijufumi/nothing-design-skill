@@ -1,8 +1,8 @@
-# Nothing Design System — Platform Mapping
+# Nothing デザインシステム — プラットフォームマッピング
 
-## 1. HTML / CSS / WEB
+## 1. HTML / CSS / Web
 
-Load fonts via Google Fonts `<link>` or `@import`. Use CSS custom properties, `rem` for type, `px` for spacing/borders. Dark/light via `prefers-color-scheme` or class toggle.
+Google Fonts の `<link>` または `@import` でフォントを読み込む。CSS カスタムプロパティを使用し、タイプには `rem`、スペーシング/ボーダーには `px` を使用。ダーク/ライトの切り替えは `prefers-color-scheme` またはクラス切り替えで。
 
 ```css
 :root {
@@ -33,9 +33,9 @@ Load fonts via Google Fonts `<link>` or `@import`. Use CSS custom properties, `r
 
 ---
 
-## 2. SWIFTUI / iOS
+## 2. SwiftUI / iOS
 
-Register fonts in Info.plist, bundle `.ttf` files. Use `@Environment(\.colorScheme)` for mode switching.
+Info.plist にフォントを登録し、`.ttf` ファイルをバンドルする。モード切り替えには `@Environment(\.colorScheme)` を使用。
 
 ```swift
 extension Color {
@@ -55,10 +55,10 @@ extension Color {
 }
 ```
 
-Light mode values in tokens.md Dark/Light table. Derive Font extension from font stack table (trivial: `.custom("Doto"/"SpaceGrotesk-Regular"/"SpaceMono-Regular", size:)`).
+ライトモードの値は tokens.md のダーク/ライトテーブルを参照。フォントスタックテーブルから Font extension を導出する（簡単：`.custom("Doto"/"SpaceGrotesk-Regular"/"SpaceMono-Regular", size:)`）。
 
 ---
 
-## 3. PAPER (DESIGN TOOL)
+## 3. Paper（デザインツール）
 
-Use `get_font_family_info` to verify fonts before writing styles. Direct hex values (no CSS variables). Dark mode as default canvas, light mode as separate artboard.
+スタイルを書く前に `get_font_family_info` でフォントを確認する。直接 hex 値を使用（CSS 変数なし）。デフォルトキャンバスはダークモード、ライトモードは別アートボードとして。

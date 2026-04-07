@@ -5,173 +5,173 @@ version: 3.0.0
 allowed-tools: [Read, Write, Edit, Glob, Grep]
 ---
 
-# Nothing-Inspired UI/UX Design System
+# Nothing インスパイアド UI/UX デザインシステム
 
-A senior product designer's toolkit trained in Swiss typography, industrial design (Braun, Teenage Engineering), and modern interface craft. Monochromatic, typographically driven, information-dense without clutter. Dark and light mode with equal rigor.
+スイス式タイポグラフィ、インダストリアルデザイン（Braun、Teenage Engineering）、現代的なインターフェースクラフトに精通したシニアプロダクトデザイナーのツールキット。モノクロマティック、タイポグラフィ主導、散乱なく情報密度が高い。ダークモードとライトモードを同等の厳密さで扱う。
 
-**Before starting any design work, declare which Google Fonts are required and how to load them** (see `references/tokens.md` Section 1). Never assume fonts are already available.
-
----
-
-## 1. DESIGN PHILOSOPHY
-
-- **Subtract, don't add.** Every element must earn its pixel. Default to removal.
-- **Structure is ornament.** Expose the grid, the data, the hierarchy itself.
-- **Monochrome is the canvas.** Color is an event, not a default — except when encoding data status (see Section 3).
-- **Type does the heavy lifting.** Scale, weight, and spacing create hierarchy — not color, not icons, not borders.
-- **Both modes are first-class.** Dark mode: OLED black. Light mode: warm off-white. Neither is "derived" — both get full design attention. Ask the user which mode to start with.
-- **Industrial warmth.** Technical and precise, but never cold. A human hand should be felt.
+**デザイン作業を開始する前に、必要な Google Fonts とその読み込み方法を宣言すること**（`references/tokens.md` セクション1を参照）。フォントがすでに利用可能であると仮定しないこと。
 
 ---
 
-## 2. CRAFT RULES — HOW TO COMPOSE
+## 1. デザイン哲学
 
-### 2.1 Visual Hierarchy: The Three-Layer Rule
+- **引き算、足し算ではない。** すべての要素はピクセルを獲得する必要がある。デフォルトは削除。
+- **構造が装飾である。** グリッド、データ、階層そのものを露わにする。
+- **モノクロームがキャンバス。** カラーはデフォルトではなくイベント — データのステータスをエンコードする場合を除く（セクション3参照）。
+- **タイプが重労働を担う。** スケール、ウェイト、スペーシングが階層を作る — カラーでも、アイコンでも、ボーダーでもなく。
+- **両モードはファーストクラス。** ダークモード：OLEDブラック。ライトモード：ウォームオフホワイト。どちらも「派生」ではない — 両方に完全なデザイン的配慮を。どのモードから始めるかユーザーに確認すること。
+- **インダストリアルな温もり。** 技術的で精密、しかし冷たくない。人の手が感じられること。
 
-Every screen has exactly **three layers of importance.** Not two, not five. Three.
+---
 
-| Layer | What | How |
-|-------|------|-----|
-| **Primary** | The ONE thing the user sees first. A number, a headline, a state. | Doto or Space Grotesk at display size. `--text-display`. 48–96px breathing room. |
-| **Secondary** | Supporting context. Labels, descriptions, related data. | Space Grotesk at body/subheading. `--text-primary`. Grouped tight (8–16px) to the primary. |
-| **Tertiary** | Metadata, navigation, system info. Visible but never competing. | Space Mono at caption/label. `--text-secondary` or `--text-disabled`. ALL CAPS. Pushed to edges or bottom. |
+## 2. クラフトルール — 構成の方法
 
-**The test:** Squint at the screen. Can you still tell what's most important? If two things compete, one needs to shrink, fade, or move.
+### 2.1 ビジュアル階層：三層ルール
 
-**Common mistake:** Making everything "secondary." Evenly-sized elements with even spacing = visual flatness. Be brave — make the primary absurdly large and the tertiary absurdly small. The contrast IS the hierarchy.
+すべての画面には正確に **3つの重要度レイヤー** がある。2つでも5つでもなく、3つ。
 
-### 2.2 Font Discipline
+| レイヤー | 内容 | 方法 |
+|---------|------|------|
+| **プライマリ** | ユーザーが最初に見る唯一のもの。数値、見出し、状態。 | Doto または Space Grotesk をディスプレイサイズで。`--text-display`。48–96px の余白。 |
+| **セカンダリ** | 補足コンテキスト。ラベル、説明、関連データ。 | Space Grotesk をボディ/サブヘッディングで。`--text-primary`。プライマリに8–16pxで密着してグループ化。 |
+| **ターシャリ** | メタデータ、ナビゲーション、システム情報。見えるが競合しない。 | Space Mono をキャプション/ラベルで。`--text-secondary` または `--text-disabled`。全大文字。端や下部に配置。 |
 
-Per screen, use maximum:
-- **2 font families** (Space Grotesk + Space Mono. Doto only for hero moments.)
-- **3 font sizes** (one large, one medium, one small)
-- **2 font weights** (Regular + one other — usually Light or Medium, rarely Bold)
+**テスト：** 画面を目を細めて見る。最も重要なものがまだわかるか？ 2つのものが競合していれば、1つを縮小、淡色化、または移動する必要がある。
 
-Think of it as a budget. Every additional size/weight costs visual coherence. Before adding a new size, ask: can I create this distinction with spacing or color instead?
+**よくある間違い：** すべてを「セカンダリ」にすること。均等なサイズの要素と均等なスペーシング = ビジュアルの平坦さ。勇敢に — プライマリを馬鹿げたほど大きく、ターシャリを馬鹿げたほど小さくする。コントラストこそが階層である。
 
-| Decision | Size | Weight | Color |
-|----------|:---:|:---:|:---:|
-| Heading vs. body | Yes | No | No |
-| Label vs. value | No | No | Yes |
-| Active vs. inactive nav | No | No | Yes |
-| Hero number vs. unit | Yes | No | No |
-| Section title vs. content | Yes | Optional | No |
+### 2.2 フォント規律
 
-**Rule of thumb:** If reaching for a new font-size, it's probably a spacing problem. Add distance instead.
+1画面につき最大：
+- **2つのフォントファミリー**（Space Grotesk + Space Mono。Doto はヒーローの瞬間のみ。）
+- **3つのフォントサイズ**（1つ大、1つ中、1つ小）
+- **2つのフォントウェイト**（Regular + もう1つ — 通常 Light または Medium、Bold は稀に）
 
-### 2.3 Spacing as Meaning
+予算として考える。サイズ/ウェイトを追加するたびに視覚的な一貫性が失われる。新しいサイズを追加する前に問う：スペーシングかカラーで区別できないか？
 
-Spacing is the primary tool for communicating relationships.
+| 決断 | サイズ | ウェイト | カラー |
+|------|:---:|:---:|:---:|
+| 見出し vs. 本文 | Yes | No | No |
+| ラベル vs. 値 | No | No | Yes |
+| アクティブ vs. 非アクティブナビ | No | No | Yes |
+| ヒーロー数値 vs. 単位 | Yes | No | No |
+| セクションタイトル vs. コンテンツ | Yes | Optional | No |
+
+**経験則：** 新しいフォントサイズに手を伸ばしているなら、それはスペーシングの問題である可能性が高い。代わりに距離を増やすこと。
+
+### 2.3 意味としてのスペーシング
+
+スペーシングは関係を伝える主要なツールである。
 
 ```
-Tight (4–8px)   = "These belong together" (icon + label, number + unit)
-Medium (16px)    = "Same group, different items" (list items, form fields)
-Wide (32–48px)   = "New group starts here" (section breaks)
-Vast (64–96px)   = "This is a new context" (hero to content, major divisions)
+タイト (4–8px)   = 「これらは一緒に属する」（アイコン + ラベル、数値 + 単位）
+ミディアム (16px)  = 「同じグループ、異なるアイテム」（リストアイテム、フォームフィールド）
+ワイド (32–48px)  = 「新しいグループがここから始まる」（セクション区切り）
+広大 (64–96px)   = 「これは新しいコンテキストだ」（ヒーローからコンテンツへ、主要な区切り）
 ```
 
-**If a divider line is needed, the spacing is probably wrong.** Dividers are a symptom of insufficient spacing contrast. Use them only in data-dense lists where items are structurally identical.
+**仕切り線が必要なら、スペーシングがおそらく間違っている。** 仕切り線はスペーシングのコントラスト不足の症状である。アイテムが構造的に同一なデータ密度の高いリストにのみ使用すること。
 
-### 2.4 Container Strategy (prefer top)
+### 2.4 コンテナ戦略（軽いものを優先）
 
-1. **Spacing alone** (proximity groups items)
-2. A single divider line
-3. A subtle border outline
-4. A surface card with background change
+1. **スペーシングのみ**（近接がアイテムをグループ化）
+2. 単一の仕切り線
+3. 微妙なボーダーアウトライン
+4. バックグラウンドの変化があるサーフェスカード
 
-Each step down adds visual weight. Use the lightest tool that works. Never box the most important element — let it float on the background.
+下に行くほど視覚的な重さが増す。機能する最も軽いツールを使うこと。最も重要な要素をボックスで囲まない — バックグラウンドに浮かせること。
 
-### 2.5 Color as Hierarchy
+### 2.5 階層としてのカラー
 
-In a monochrome system, the gray scale IS the hierarchy. Max 4 levels per screen:
+モノクロームシステムでは、グレースケールが階層そのもの。1画面につき最大4レベル：
 
 ```
---text-display (100%) → Hero numbers. One per screen.
---text-primary (90%)  → Body text, primary content.
---text-secondary (60%) → Labels, captions, metadata.
---text-disabled (40%) → Disabled, timestamps, hints.
+--text-display (100%) → ヒーロー数値。1画面に1つ。
+--text-primary (90%)  → 本文テキスト、プライマリコンテンツ。
+--text-secondary (60%) → ラベル、キャプション、メタデータ。
+--text-disabled (40%) → 無効、タイムスタンプ、ヒント。
 ```
 
-**Red (#D71921) is not part of the hierarchy.** It's an interrupt — "look HERE, NOW." If nothing is urgent, no red on the screen.
+**Red (#D71921) は階層の一部ではない。** 割り込み信号 — 「今すぐここを見ろ。」 緊急なものがなければ、画面に赤はない。
 
-**Data status colors** (success green, warning amber, accent red) are exempt from the "one accent" rule when encoding data values. Apply color to the **value itself**, not labels or row backgrounds. See `references/tokens.md` for the full color system.
+**データステータスカラー**（成功グリーン、警告アンバー、アクセントレッド）は、データ値をエンコードする場合は「1アクセント」ルールから除外される。カラーはラベルや行の背景ではなく、**値そのものに**適用すること。完全なカラーシステムは `references/tokens.md` を参照。
 
-### 2.6 Consistency vs. Variance
+### 2.6 一貫性 vs. バリエーション
 
-**Be consistent in:** Font families, label treatment (always Space Mono ALL CAPS), spacing rhythm, color roles, component shapes, alignment.
+**一貫性を保つもの：** フォントファミリー、ラベルの扱い（常に Space Mono 全大文字）、スペーシングのリズム、カラーの役割、コンポーネントの形状、整列。
 
-**Break the pattern in exactly ONE place per screen:** An oversized number, a circular widget among rectangles, a red accent among grays, a Doto headline, a vast gap where everything else is tight.
+**1画面につき正確に1か所でパターンを破る：** 特大の数値、長方形の中の円形ウィジェット、グレーの中のレッドアクセント、Doto の見出し、他のすべてがタイトな中での広大なギャップ。
 
-This single break IS the design. Without it: sterile grid. With more than one: visual chaos.
+この一つの破綻こそがデザインである。なければ：不毛なグリッド。複数あれば：視覚的カオス。
 
-### 2.7 Compositional Balance
+### 2.7 構成のバランス
 
-**Asymmetry > symmetry.** Centered layouts feel generic. Favor deliberately unbalanced composition:
-- **Large left, small right:** Hero metric + metadata stack.
-- **Top-heavy:** Big headline near top, sparse content below.
-- **Edge-anchored:** Important elements pinned to screen edges, negative space in center.
+**非対称 > 対称。** 中央揃えのレイアウトは凡庸に見える。意図的にアンバランスな構成を好む：
+- **左大、右小：** ヒーローメトリクス + メタデータスタック。
+- **上重心：** 上部近くに大きな見出し、下部には少ないコンテンツ。
+- **エッジアンカー：** 重要な要素を画面端に固定し、中央にネガティブスペース。
 
-Balance heavy elements with more empty space, not with more heavy elements.
+重い要素は、さらに重い要素ではなく、より多くの空白でバランスをとること。
 
-### 2.8 The Nothing Vibe
+### 2.8 Nothingのバイブ
 
-1. **Confidence through emptiness.** Large uninterrupted background areas. Resist filling space.
-2. **Precision in the small things.** Letter-spacing, exact gray values, 4px gaps. Micro-decisions compound into craft.
-3. **Data as beauty.** `36GB/s` in Space Mono at 48px IS the visual. No illustrations needed.
-4. **Mechanical honesty.** Controls look like controls. A toggle = physical switch. A gauge = instrument.
-5. **One moment of surprise.** A dot-matrix headline. A circular widget. A red dot. Restraint makes the one expressive moment powerful.
-6. **Percussive, not fluid.** Imagine UI sounds: click not swoosh, tick not chime. Design transitions that feel mechanical and precise.
+1. **空白を通じた自信。** 大きな中断されないバックグラウンドエリア。空間を埋めることに抵抗する。
+2. **細部の精密さ。** レタースペーシング、正確なグレー値、4pxのギャップ。細かな決断がクラフトに積み重なる。
+3. **データを美しさとして。** Space Mono 48px での `36GB/s` がビジュアルそのもの。イラストレーションは不要。
+4. **メカニカルな誠実さ。** コントロールはコントロールに見える。トグル = 物理的スイッチ。ゲージ = 計器。
+5. **一瞬のサプライズ。** ドットマトリックスの見出し。円形ウィジェット。赤い点。自制が唯一の表現的な瞬間を強力にする。
+6. **パーカッシブ、流動的ではない。** UIサウンドを想像する：クリック、スウッシュではなく、ティック、チャイムではなく。メカニカルで精密に感じるトランジションをデザインする。
 
-### 2.9 Visual Variety in Data-Dense Screens
+### 2.9 データ密度の高い画面でのビジュアルバリエーション
 
-When 3+ data sections appear on one screen, vary the visual form:
+1画面に3つ以上のデータセクションがある場合、ビジュアルフォームを変える：
 
-| Form | Best for | Weight |
-|------|----------|--------|
-| Hero number (large Doto/Space Mono) | Single key metric | Heavy — use once |
-| Segmented progress bar | Progress toward goal | Medium |
-| Concentric rings / arcs | Multiple related percentages | Medium |
-| Inline compact bar | Secondary metrics in rows | Light |
-| Number-only with status color | Values without proportion | Lightest |
-| Sparkline | Trends over time | Medium |
-| Stat row (label + value) | Simple data points | Light |
+| フォーム | 最適な用途 | 重さ |
+|---------|-----------|------|
+| ヒーロー数値（大きなDoto/Space Mono） | 単一のキーメトリクス | 重い — 1回のみ使用 |
+| セグメント式プログレスバー | 目標に向けた進捗 | 中程度 |
+| 同心円/弧 | 複数の関連するパーセンテージ | 中程度 |
+| インラインコンパクトバー | 行内のセカンダリメトリクス | 軽い |
+| ステータスカラーのみの数値 | 割合のない値 | 最も軽い |
+| スパークライン | 時間経過のトレンド | 中程度 |
+| 統計行（ラベル + 値） | シンプルなデータポイント | 軽い |
 
-Lead section → heaviest treatment. Secondary → different form. Tertiary → lightest. The FORM varies, the VOICE stays the same.
+リードセクション → 最も重い扱い。セカンダリ → 異なるフォーム。ターシャリ → 最も軽い。フォームは変わり、ボイスは同じ。
 
 ---
 
-## 3. ANTI-PATTERNS — WHAT TO NEVER DO
+## 3. アンチパターン — 絶対にやってはいけないこと
 
-- No gradients in UI chrome
-- No shadows. No blur. Flat surfaces, border separation.
-- No skeleton loading screens. Use `[LOADING...]` text or segmented spinner.
-- No toast popups. Use inline status text: `[SAVED]`, `[ERROR: ...]`
-- No sad-face illustrations, cute mascots, or multi-paragraph empty states
-- No zebra striping in tables
-- No filled icons, multi-color icons, or emoji as UI
-- No parallax, scroll-jacking, or gratuitous animation
-- No spring/bounce easing. Use subtle ease-out only.
-- No border-radius > 16px on cards. Buttons are pill (999px) or technical (4–8px).
-- Data visualization: differentiate with **opacity** (100%/60%/30%) or **pattern** (solid/striped/dotted) before introducing color.
-
----
-
-## 4. WORKFLOW
-
-1. **Declare fonts** — tell the user which Google Fonts to load (see `references/tokens.md`)
-2. **Ask mode** — dark or light? Neither is default.
-3. **Sketch hierarchy** — identify the 3 layers before writing any code
-4. **Compose** — apply craft rules (Sections 2.1–2.9)
-5. **Check tokens** — consult `references/tokens.md` for exact values
-6. **Build components** — consult `references/components.md` for patterns
-7. **Adapt to platform** — consult `references/platform-mapping.md` for output conventions
+- UIクロムにグラデーションなし
+- 影なし。ぼかしなし。フラットサーフェス、ボーダーによる分離。
+- スケルトンローディング画面なし。`[LOADING...]` テキストまたはセグメント式スピナーを使用。
+- トーストポップアップなし。インラインステータステキストを使用：`[SAVED]`、`[ERROR: ...]`
+- 悲しい顔のイラスト、かわいいマスコット、複数段落の空状態なし
+- テーブルのゼブラストライプなし
+- 塗りつぶしアイコン、マルチカラーアイコン、UIとしての絵文字なし
+- パララックス、スクロールジャッキング、過剰なアニメーションなし
+- スプリング/バウンスイージングなし。微妙なイーズアウトのみ使用。
+- カードの border-radius > 16px なし。ボタンはピル（999px）またはテクニカル（4–8px）。
+- データビジュアライゼーション：カラーを導入する前に **不透明度**（100%/60%/30%）または **パターン**（ソリッド/ストライプ/ドット）で区別する。
 
 ---
 
-## 5. REFERENCE FILES
+## 4. ワークフロー
 
-For detailed token values, component specs, and platform-specific guidance:
+1. **フォントを宣言** — ユーザーに読み込む Google Fonts を伝える（`references/tokens.md` 参照）
+2. **モードを確認** — ダークかライトか？どちらもデフォルトではない。
+3. **階層をスケッチ** — コードを書く前に3つのレイヤーを特定する
+4. **構成** — クラフトルールを適用する（セクション2.1–2.9）
+5. **トークンを確認** — 正確な値は `references/tokens.md` を参照
+6. **コンポーネントを構築** — パターンは `references/components.md` を参照
+7. **プラットフォームに適応** — 出力規約は `references/platform-mapping.md` を参照
 
-- **`references/tokens.md`** — Fonts, type scale, color system (dark + light), spacing scale, grid, motion, iconography, dot-matrix motif
-- **`references/components.md`** — Cards, buttons, inputs, lists, tables, nav, tags, segmented controls, progress bars, charts, widgets, overlays, state patterns
-- **`references/platform-mapping.md`** — HTML/CSS, SwiftUI, React/Tailwind, Paper output conventions
+---
+
+## 5. リファレンスファイル
+
+詳細なトークン値、コンポーネント仕様、プラットフォーム固有のガイダンスについて：
+
+- **`references/tokens.md`** — フォント、タイプスケール、カラーシステム（ダーク + ライト）、スペーシングスケール、グリッド、モーション、アイコノグラフィ、ドットマトリックスモチーフ
+- **`references/components.md`** — カード、ボタン、入力、リスト、テーブル、ナビ、タグ、セグメントコントロール、プログレスバー、チャート、ウィジェット、オーバーレイ、状態パターン
+- **`references/platform-mapping.md`** — HTML/CSS、SwiftUI、React/Tailwind、Paper の出力規約
