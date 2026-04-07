@@ -1,74 +1,74 @@
-# Nothing Design System — Tokens
+# Nothing デザインシステム — トークン
 
-## 1. TYPOGRAPHY
+## 1. タイポグラフィ
 
-### Font Stack
+### フォントスタック
 
-| Role | Font | Fallback | Weight |
-|------|------|----------|--------|
-| **Display** | `"Doto"` | `"Space Mono", monospace` | 400–700, variable dot-size |
-| **Body / UI** | `"Space Grotesk"` | `"DM Sans", system-ui, sans-serif` | Light 300, Regular 400, Medium 500, Bold 700 |
-| **Data / Labels** | `"Space Mono"` | `"JetBrains Mono", "SF Mono", monospace` | Regular 400, Bold 700 |
+| 役割 | フォント | フォールバック | ウェイト |
+|------|---------|--------------|---------|
+| **ディスプレイ** | `"Doto"` | `"Space Mono", monospace` | 400–700、可変ドットサイズ |
+| **ボディ / UI** | `"Space Grotesk"` | `"DM Sans", system-ui, sans-serif` | Light 300, Regular 400, Medium 500, Bold 700 |
+| **データ / ラベル** | `"Space Mono"` | `"JetBrains Mono", "SF Mono", monospace` | Regular 400, Bold 700 |
 
-**Why these fonts:** Doto = variable dot-matrix (closest to NDot 57). Space Grotesk + Space Mono by Colophon Foundry — same foundry as Nothing's actual typefaces. Shared design DNA.
+**このフォントの理由：** Doto = 可変ドットマトリックス（NDot 57に最も近い）。Space Grotesk + Space Mono は Colophon Foundry 製 — Nothing の実際の書体と同じファウンドリ。共通のデザインDNA。
 
-### Type Scale
+### タイプスケール
 
-| Token | Size | Line Height | Letter Spacing | Use |
-|-------|------|-------------|----------------|-----|
-| `--display-xl` | 72px | 1.0 | -0.03em | Hero numbers, time displays |
-| `--display-lg` | 48px | 1.05 | -0.02em | Section heroes, percentages |
-| `--display-md` | 36px | 1.1 | -0.02em | Page titles |
-| `--heading` | 24px | 1.2 | -0.01em | Section headings |
-| `--subheading` | 18px | 1.3 | 0 | Subsections |
-| `--body` | 16px | 1.5 | 0 | Body text |
-| `--body-sm` | 14px | 1.5 | 0.01em | Secondary body |
-| `--caption` | 12px | 1.4 | 0.04em | Timestamps, footnotes |
-| `--label` | 11px | 1.2 | 0.08em | ALL CAPS monospace labels |
+| トークン | サイズ | 行の高さ | レタースペーシング | 用途 |
+|---------|-------|---------|----------------|------|
+| `--display-xl` | 72px | 1.0 | -0.03em | ヒーロー数値、時刻表示 |
+| `--display-lg` | 48px | 1.05 | -0.02em | セクションヒーロー、パーセンテージ |
+| `--display-md` | 36px | 1.1 | -0.02em | ページタイトル |
+| `--heading` | 24px | 1.2 | -0.01em | セクション見出し |
+| `--subheading` | 18px | 1.3 | 0 | サブセクション |
+| `--body` | 16px | 1.5 | 0 | 本文テキスト |
+| `--body-sm` | 14px | 1.5 | 0.01em | セカンダリ本文 |
+| `--caption` | 12px | 1.4 | 0.04em | タイムスタンプ、脚注 |
+| `--label` | 11px | 1.2 | 0.08em | 全大文字モノスペースラベル |
 
-### Typographic Rules
+### タイポグラフィルール
 
-- **Doto:** 36px+ only, tight tracking, never for body text
-- **Labels:** Always Space Mono, ALL CAPS, 0.06–0.1em spacing, 11–12px ("instrument panel" labels)
-- **Data/Numbers:** Always Space Mono. Units as `--label` size, slightly raised, adjacent
-- **Hierarchy:** display (Doto) > heading (Space Grotesk) > label (Space Mono caps) > body (Space Grotesk). Four levels max.
+- **Doto：** 36px以上のみ、タイトなトラッキング、本文テキストには使用しない
+- **ラベル：** 常に Space Mono、全大文字、0.06–0.1em スペーシング、11–12px（「計器パネル」ラベル）
+- **データ/数値：** 常に Space Mono。単位は `--label` サイズ、わずかに上げて隣接
+- **階層：** ディスプレイ（Doto）> 見出し（Space Grotesk）> ラベル（Space Mono 大文字）> ボディ（Space Grotesk）。最大4レベル。
 
 ---
 
-## 2. COLOR SYSTEM
+## 2. カラーシステム
 
-### Primary Palette (Dark Mode)
+### プライマリパレット（ダークモード）
 
-| Token | Hex | Contrast on #000 | Role |
-|-------|-----|-------------------|------|
-| `--black` | `#000000` | — | Primary background (OLED) |
-| `--surface` | `#111111` | 1.3:1 | Elevated surfaces, cards |
-| `--surface-raised` | `#1A1A1A` | 1.5:1 | Secondary elevation |
-| `--border` | `#222222` | — | Subtle dividers (decorative only) |
-| `--border-visible` | `#333333` | — | Intentional borders, wireframe lines |
-| `--text-disabled` | `#666666` | 4.0:1 | Disabled text, decorative elements |
-| `--text-secondary` | `#999999` | 6.3:1 | Labels, captions, metadata |
-| `--text-primary` | `#E8E8E8` | 16.5:1 | Body text |
-| `--text-display` | `#FFFFFF` | 21:1 | Headlines, hero numbers |
+| トークン | Hex | #000 上のコントラスト | 役割 |
+|---------|-----|-------------------|------|
+| `--black` | `#000000` | — | プライマリバックグラウンド（OLED） |
+| `--surface` | `#111111` | 1.3:1 | 高くなったサーフェス、カード |
+| `--surface-raised` | `#1A1A1A` | 1.5:1 | セカンダリ高さ |
+| `--border` | `#222222` | — | 微妙な仕切り（装飾のみ） |
+| `--border-visible` | `#333333` | — | 意図的なボーダー、ワイヤーフレーム線 |
+| `--text-disabled` | `#666666` | 4.0:1 | 無効テキスト、装飾要素 |
+| `--text-secondary` | `#999999` | 6.3:1 | ラベル、キャプション、メタデータ |
+| `--text-primary` | `#E8E8E8` | 16.5:1 | 本文テキスト |
+| `--text-display` | `#FFFFFF` | 21:1 | 見出し、ヒーロー数値 |
 
-### Accent & Status Colors
+### アクセントとステータスカラー
 
-| Token | Hex | Usage |
-|-------|-----|-------|
-| `--accent` | `#D71921` | Signal light: active states, destructive, urgent. One per screen as UI element. Never decorative. |
-| `--accent-subtle` | `rgba(215,25,33,0.15)` | Accent tint backgrounds |
-| `--success` | `#4A9E5C` | Confirmed, completed, connected |
-| `--warning` | `#D4A843` | Caution, pending, degraded |
-| `--error` | `#D71921` | Shares accent red — errors ARE the accent moment |
-| `--info` | `#999999` | Uses secondary text color |
-| `--interactive` | `#007AFF` / `#5B9BF6` | Tappable text: links, picker values. Not for buttons. |
+| トークン | Hex | 用途 |
+|---------|-----|------|
+| `--accent` | `#D71921` | シグナルライト：アクティブ状態、破壊的アクション、緊急。UIエレメントとして1画面に1つ。装飾的使用なし。 |
+| `--accent-subtle` | `rgba(215,25,33,0.15)` | アクセントティントバックグラウンド |
+| `--success` | `#4A9E5C` | 確認済み、完了、接続済み |
+| `--warning` | `#D4A843` | 注意、保留中、劣化 |
+| `--error` | `#D71921` | アクセントレッドと共有 — エラーはアクセントの瞬間 |
+| `--info` | `#999999` | セカンダリテキストカラーを使用 |
+| `--interactive` | `#007AFF` / `#5B9BF6` | タップ可能なテキスト：リンク、ピッカー値。ボタンには使用しない。 |
 
-**Data status colors:** `--success` = good/in range, `--warning` = moderate/attention, `--accent` = bad/over limit, `--text-primary` = neutral. Apply color to **value**, not label or background. Labels stay `--text-secondary`. Trend arrows inherit value color.
+**データステータスカラー：** `--success` = 良好/範囲内、`--warning` = 中程度/注意、`--accent` = 悪い/制限超過、`--text-primary` = 中立。カラーはラベルやバックグラウンドではなく**値に**適用すること。ラベルは `--text-secondary` のまま。トレンド矢印は値のカラーを継承。
 
-### Dark / Light Mode
+### ダーク / ライトモード
 
-| Token | Dark | Light |
-|-------|------|-------|
+| トークン | ダーク | ライト |
+|---------|------|-------|
 | `--black` | `#000000` | `#F5F5F5` |
 | `--surface` | `#111111` | `#FFFFFF` |
 | `--surface-raised` | `#1A1A1A` | `#F0F0F0` |
@@ -80,54 +80,54 @@
 | `--text-display` | `#FFFFFF` | `#000000` |
 | `--interactive` | `#5B9BF6` | `#007AFF` |
 
-**Identical across modes:** Accent red, status colors, ALL CAPS labels, fonts, type scale, spacing, component shapes.
+**両モードで同一：** アクセントレッド、ステータスカラー、全大文字ラベル、フォント、タイプスケール、スペーシング、コンポーネント形状。
 
-**Dark feel:** Instrument panel in a dark room. OLED black, white data glowing.
-**Light feel:** Printed technical manual. Off-white paper (#F5F5F5), black ink. Cards = `#FFFFFF` on off-white page = subtle elevation without shadows.
-
----
-
-## 3. SPACING
-
-### Spacing Scale (8px base)
-
-| Token | Value | Use |
-|-------|-------|-----|
-| `--space-2xs` | 2px | Optical adjustments only |
-| `--space-xs` | 4px | Icon-to-label gaps, tight padding |
-| `--space-sm` | 8px | Component internal spacing |
-| `--space-md` | 16px | Standard padding, element gaps |
-| `--space-lg` | 24px | Group separation |
-| `--space-xl` | 32px | Section margins |
-| `--space-2xl` | 48px | Major section breaks |
-| `--space-3xl` | 64px | Page-level vertical rhythm |
-| `--space-4xl` | 96px | Hero breathing room |
+**ダークの感覚：** 暗い部屋の計器パネル。OLEDブラック、白いデータが光る。
+**ライトの感覚：** 印刷された技術マニュアル。オフホワイトの紙（#F5F5F5）、黒いインク。カード = オフホワイトページの上の `#FFFFFF` = 影なしの微妙な高さ。
 
 ---
 
-## 4. MOTION & INTERACTION
+## 3. スペーシング
 
-- **Duration:** 150–250ms micro, 300–400ms transitions
-- **Easing:** `cubic-bezier(0.25, 0.1, 0.25, 1)` — subtle ease-out. No spring/bounce.
-- Prefer opacity over position. Elements fade, don't slide.
-- Hover: border/text brightens. No scale, no shadows.
-- No parallax, scroll-jacking, gratuitous animation.
+### スペーシングスケール（8pxベース）
+
+| トークン | 値 | 用途 |
+|---------|---|------|
+| `--space-2xs` | 2px | 光学的調整のみ |
+| `--space-xs` | 4px | アイコン-ラベルギャップ、タイトパディング |
+| `--space-sm` | 8px | コンポーネント内部スペーシング |
+| `--space-md` | 16px | 標準パディング、要素ギャップ |
+| `--space-lg` | 24px | グループ分離 |
+| `--space-xl` | 32px | セクションマージン |
+| `--space-2xl` | 48px | 主要セクション区切り |
+| `--space-3xl` | 64px | ページレベルの垂直リズム |
+| `--space-4xl` | 96px | ヒーローの余白 |
 
 ---
 
-## 5. ICONOGRAPHY
+## 4. モーション & インタラクション
 
-- Monoline, 1.5px stroke, no fill. 24x24 base, 20x20 live area. Round caps/joins.
-- Color inherits text color. Max 5–6 strokes.
-- Preferred: Lucide (thin), Phosphor (thin). Never filled or multi-color.
+- **デュレーション：** 150–250ms マイクロ、300–400ms トランジション
+- **イージング：** `cubic-bezier(0.25, 0.1, 0.25, 1)` — 微妙なイーズアウト。スプリング/バウンスなし。
+- 位置よりも不透明度を優先。要素はフェード、スライドしない。
+- ホバー：ボーダー/テキストが明るくなる。スケールなし、影なし。
+- パララックス、スクロールジャッキング、過剰なアニメーションなし。
 
 ---
 
-## 6. DOT-MATRIX MOTIF
+## 5. アイコノグラフィ
 
-**When to use:** Hero typography (Doto), decorative grid backgrounds, dot-grid data viz, loading indicators, empty state illustrations.
+- モノライン、1.5px ストローク、塗りつぶしなし。24x24 ベース、20x20 ライブエリア。丸みのあるキャップ/ジョイン。
+- カラーはテキストカラーを継承。最大5–6ストローク。
+- 推奨：Lucide（thin）、Phosphor（thin）。塗りつぶしやマルチカラーは使用しない。
 
-### CSS Implementation
+---
+
+## 6. ドットマトリックスモチーフ
+
+**使用タイミング：** ヒーロータイポグラフィ（Doto）、装飾的グリッドバックグラウンド、ドットグリッドデータビズ、ローディングインジケーター、空状態のイラスト。
+
+### CSS実装
 ```css
 .dot-grid {
   background-image: radial-gradient(circle, var(--border-visible) 1px, transparent 1px);
@@ -139,4 +139,4 @@
 }
 ```
 
-Dots 1–2px, uniform 12–16px grid. Opacity 0.1–0.2 for backgrounds, full for data. Never as container border or button style.
+ドット1–2px、均一な12–16pxグリッド。バックグラウンドには不透明度0.1–0.2、データには全不透明度。コンテナボーダーやボタンスタイルとしては使用しない。

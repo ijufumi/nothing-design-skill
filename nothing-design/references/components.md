@@ -1,153 +1,153 @@
-# Nothing Design System — Components
+# Nothing デザインシステム — コンポーネント
 
-## 1. CARDS / SURFACES
+## 1. カード / サーフェス
 
-- Background: `--surface` or `--surface-raised`
-- Border: `1px solid --border`, or none. Radius: 12–16px cards, 8px compact, 4px technical
-- Padding: 16–24px. No shadows. Flat surfaces, border separation.
-
----
-
-## 2. BUTTONS
-
-| Variant | Background | Border | Text | Radius |
-|---------|-----------|--------|------|--------|
-| Primary | `--text-display` (#FFF) | none | `--black` | 999px (pill) |
-| Secondary | transparent | `1px solid --border-visible` | `--text-primary` | 999px |
-| Ghost | transparent | none | `--text-secondary` | 0 |
-| Destructive | transparent | `1px solid --accent` | `--accent` | 999px |
-
-All buttons: `Space Mono`, 13px, ALL CAPS, letter-spacing 0.06em, padding 12px 24px. Min height 44px.
+- バックグラウンド：`--surface` または `--surface-raised`
+- ボーダー：`1px solid --border`、またはなし。角丸：カード12–16px、コンパクト8px、テクニカル4px
+- パディング：16–24px。影なし。フラットサーフェス、ボーダーによる分離。
 
 ---
 
-## 3. INPUTS
+## 2. ボタン
 
-- Underline preferred (`1px solid --border-visible` bottom) or full border 8px radius
-- Label above: `--label` style (Space Mono, ALL CAPS, `--text-secondary`)
-- Focus: border → `--text-primary`. Error: border → `--accent`, message below in `--accent`
-- Data-entry fields: `Space Mono` for input text
+| バリアント | バックグラウンド | ボーダー | テキスト | 角丸 |
+|----------|--------------|--------|--------|------|
+| プライマリ | `--text-display` (#FFF) | なし | `--black` | 999px（ピル） |
+| セカンダリ | transparent | `1px solid --border-visible` | `--text-primary` | 999px |
+| ゴースト | transparent | なし | `--text-secondary` | 0 |
+| 破壊的 | transparent | `1px solid --accent` | `--accent` | 999px |
 
----
-
-## 4. LISTS / DATA ROWS
-
-- Dividers: `1px solid --border`, full-width. Row padding: 12–16px vertical
-- Left: label (Space Mono caps, `--text-secondary`). Right: value (`--text-primary`)
-- Never alternating row backgrounds. Use dividers.
-
-**Stat rows:** Label left (Space Mono, ALL CAPS, `--text-secondary`), value right (color = status color), unit adjacent in `--label` size. Trend arrow same color as value.
-
-**Hierarchical rows:** Sub-items indented 16–24px, same divider treatment. No tree lines or expand/collapse — indentation IS the hierarchy.
+すべてのボタン：`Space Mono`、13px、全大文字、レタースペーシング 0.06em、パディング 12px 24px。最小高さ 44px。
 
 ---
 
-## 5. TABLES / DATA GRIDS
+## 3. 入力フィールド
 
-- Header: `--label` style, bottom border `--border-visible`
-- Cell text: `Space Mono` numeric, `Space Grotesk` text. Cell padding: 12px 16px
-- Numbers right, text left. No zebra striping, no cell backgrounds.
-- Active row: `--surface-raised` background, left `2px solid --accent` indicator
-
----
-
-## 6. NAVIGATION
-
-- Bottom bar mobile, horizontal text bar desktop
-- Labels: Space Mono, ALL CAPS. Active: `--text-display` + dot/underline. Inactive: `--text-disabled`
-- Bracket `[ HOME ]  GALLERY  INFO` or pipe `HOME | GALLERY | INFO`
-- **Back button:** Circular 40–44px, `--surface` bg, thin chevron `<`, top-left 16px from edges
+- アンダーライン推奨（`1px solid --border-visible` 下部）または全ボーダー 8px 角丸
+- 上部ラベル：`--label` スタイル（Space Mono、全大文字、`--text-secondary`）
+- フォーカス：ボーダー → `--text-primary`。エラー：ボーダー → `--accent`、下部にメッセージを `--accent` で
+- データ入力フィールド：入力テキストに `Space Mono`
 
 ---
 
-## 7. TAGS / CHIPS
+## 4. リスト / データ行
 
-- Border: `1px solid --border-visible`, no fill. Text: Space Mono, `--caption`, ALL CAPS
-- Radius: 999px (pill) or 4px (technical). Padding: 4px 12px. Active: `--text-display` border+text
+- 仕切り：`1px solid --border`、全幅。行パディング：12–16px 垂直
+- 左：ラベル（Space Mono 大文字、`--text-secondary`）。右：値（`--text-primary`）
+- 交互の行バックグラウンドなし。仕切りを使用。
 
----
+**統計行：** ラベル左（Space Mono、全大文字、`--text-secondary`）、値右（カラー = ステータスカラー）、単位は `--label` サイズで隣接。トレンド矢印は値と同色。
 
-## 8. SEGMENTED CONTROL
-
-- Container: `1px solid --border-visible`, pill or 8px rounded
-- Active: `--text-display` bg, `--black` text (inverted). Inactive: transparent, `--text-secondary`
-- Text: Space Mono, ALL CAPS, `--label` size. Height: 36–44px. Transition: 200ms ease-out
-- Max 2–4 segments
+**階層的行：** サブアイテムは16–24pxインデント、同じ仕切り扱い。ツリー線や展開/折りたたみなし — インデントこそが階層。
 
 ---
 
-## 9. DATE / PERIOD NAVIGATION
+## 5. テーブル / データグリッド
 
-- Layout: `< LABEL >` — back arrow, label, forward arrow
-- Label: Space Mono/Grotesk, ALL CAPS. Arrows: thin chevrons, `--text-secondary`, 44px touch
-- No calendar popovers — linear stepping IS the interaction
-
----
-
-## 10. TOGGLES / SWITCHES
-
-- Pill track, circle thumb. Off: `--border-visible` track, `--text-disabled` thumb
-- On: `--text-display` track, `--black` thumb. Min touch target: 44px
+- ヘッダー：`--label` スタイル、下部ボーダー `--border-visible`
+- セルテキスト：数値は `Space Mono`、テキストは `Space Grotesk`。セルパディング：12px 16px
+- 数値は右寄せ、テキストは左寄せ。ゼブラストライプなし、セルバックグラウンドなし。
+- アクティブ行：`--surface-raised` バックグラウンド、左 `2px solid --accent` インジケーター
 
 ---
 
-## 11. SEGMENTED PROGRESS BARS
+## 6. ナビゲーション
 
-The signature data visualization. Discrete blocks — mechanical, instrument-like.
-
-**Anatomy:** Label + value above, full-width bar of discrete rectangular segments with 2px gaps below.
-
-**Segments:** Square-ended blocks, no border-radius. Filled = solid status color. Empty = `--border` (dark) / `#E0E0E0` (light).
-
-| State | Fill | When |
-|-------|------|------|
-| Neutral | `--text-display` | Within normal range |
-| Over limit | `--accent` | Exceeds target |
-| Good | `--success` | Healthy range |
-| Moderate | `--warning` | Caution zone |
-
-**Overflow:** Filled segments continue past "full" mark in status color (typically red).
-
-**Sizes:** Hero 16–20px, Standard 8–12px, Compact 4–6px height.
-
-Always pair with numeric readout. Bar = proportion, number = precision.
+- モバイルはボトムバー、デスクトップは水平テキストバー
+- ラベル：Space Mono、全大文字。アクティブ：`--text-display` + ドット/アンダーライン。非アクティブ：`--text-disabled`
+- ブラケット `[ HOME ]  GALLERY  INFO` またはパイプ `HOME | GALLERY | INFO`
+- **戻るボタン：** 円形 40–44px、`--surface` 背景、薄いシェブロン `<`、端から16px の左上
 
 ---
 
-## 12. OTHER DATA VISUALIZATION
+## 7. タグ / チップ
 
-- **Bar charts:** Vertical, white fill, `--border` remainder. Square ends.
-- **Gauges:** Thin stroke circles + tick marks, numeric readout centered/adjacent.
-- **Dot grids:** Vary opacity/size for heat maps. Uniform spacing.
-- **Category differentiation:** Opacity → pattern → line style → color (last resort).
-- Always show numeric value alongside any visual.
-
-**Charts:** Line 1.5–2px `--text-display`, average dashed 1px `--text-secondary`. Axis labels: Space Mono, `--caption`. Grid: `--border`, horizontal only. No area fill, no legend boxes — label lines directly.
+- ボーダー：`1px solid --border-visible`、塗りつぶしなし。テキスト：Space Mono、`--caption`、全大文字
+- 角丸：999px（ピル）または 4px（テクニカル）。パディング：4px 12px。アクティブ：`--text-display` ボーダー+テキスト
 
 ---
 
-## 13. WIDGETS (DASHBOARD CARDS)
+## 8. セグメントコントロール
 
-- `--surface` bg, 16px radius. Hero metric: large Doto/Space Mono, left-aligned
-- Unit: `--label` size, adjacent. Category: ALL CAPS Space Mono top-left
-- Instrument gauges: compass, thermometer, dial motifs
-
----
-
-## 14. OVERLAYS & LAYERING
-
-No shadows. Layering through background contrast and borders.
-
-- **Modals:** Backdrop `rgba(0,0,0,0.8)`, dialog `--surface` + `1px solid --border-visible` + 16px radius, centered max 480px. Close: `[ X ]` top-right ghost button.
-- **Bottom sheets:** `--surface`, 2px handle bar centered, 16px top radius, drag-to-dismiss. Full-page sheets: title centered + dismiss button right, sections with `--text-secondary` headings.
-- **Dropdowns:** `--surface-raised`, `1px solid --border-visible` 8px radius, 44px items. Selected: left 2px accent bar. No shadow.
-- **Toasts:** None. Use inline status text: `[SAVED]`, `[ERROR: ...]`. Space Mono, `--caption`, near trigger.
+- コンテナ：`1px solid --border-visible`、ピルまたは 8px 角丸
+- アクティブ：`--text-display` 背景、`--black` テキスト（反転）。非アクティブ：transparent、`--text-secondary`
+- テキスト：Space Mono、全大文字、`--label` サイズ。高さ：36–44px。トランジション：200ms ease-out
+- 最大 2–4 セグメント
 
 ---
 
-## 15. STATE PATTERNS
+## 9. 日付 / 期間ナビゲーション
 
-- **Error:** Input border → `--accent` + message below. Form-level: summary box `1px solid --accent`. Inline: `[ERROR]` prefix. Never red backgrounds or alert banners.
-- **Empty:** Centered, 96px+ padding. Headline `--text-secondary`, 1 sentence description `--text-disabled`. Optional dot-matrix illustration. No mascots.
-- **Loading:** Segmented spinner (hardware-style), or segmented bar + percentage. No skeletons — use `[LOADING]` bracket text.
-- **Disabled:** Opacity 0.4 or `--text-disabled`. Borders fade to `--border`.
+- レイアウト：`< LABEL >` — 戻る矢印、ラベル、進む矢印
+- ラベル：Space Mono/Grotesk、全大文字。矢印：薄いシェブロン、`--text-secondary`、44px タッチ
+- カレンダーポップオーバーなし — 線形ステッピングがインタラクション
+
+---
+
+## 10. トグル / スイッチ
+
+- ピルトラック、円形サム。オフ：`--border-visible` トラック、`--text-disabled` サム
+- オン：`--text-display` トラック、`--black` サム。最小タッチターゲット：44px
+
+---
+
+## 11. セグメント式プログレスバー
+
+シグネチャーデータビジュアライゼーション。個別ブロック — メカニカル、計器的。
+
+**構造：** 上部にラベル + 値、下部に2pxギャップのある個別の長方形セグメントの全幅バー。
+
+**セグメント：** 角丸なしの四角いブロック。塗りつぶし = ソリッドステータスカラー。空 = `--border`（ダーク）/ `#E0E0E0`（ライト）。
+
+| 状態 | 塗りつぶし | タイミング |
+|------|---------|---------|
+| ニュートラル | `--text-display` | 通常範囲内 |
+| 制限超過 | `--accent` | 目標を超える |
+| 良好 | `--success` | 健全な範囲 |
+| 中程度 | `--warning` | 注意ゾーン |
+
+**オーバーフロー：** 塗りつぶされたセグメントは「満杯」マークを超えてステータスカラー（通常は赤）で続く。
+
+**サイズ：** ヒーロー 16–20px、標準 8–12px、コンパクト 4–6px 高さ。
+
+必ず数値読み取りと組み合わせること。バー = 割合、数値 = 精度。
+
+---
+
+## 12. その他のデータビジュアライゼーション
+
+- **棒グラフ：** 垂直、白塗り、`--border` 残り。四角い端。
+- **ゲージ：** 薄いストローク円 + 目盛り、数値読み取りは中央/隣接。
+- **ドットグリッド：** ヒートマップに不透明度/サイズを変える。均一なスペーシング。
+- **カテゴリ差別化：** 不透明度 → パターン → 線スタイル → カラー（最後の手段）。
+- 常に視覚要素と並んで数値を表示。
+
+**チャート：** ライン 1.5–2px `--text-display`、平均破線 1px `--text-secondary`。軸ラベル：Space Mono、`--caption`。グリッド：`--border`、水平のみ。エリア塗りつぶしなし、凡例ボックスなし — 線に直接ラベルを付ける。
+
+---
+
+## 13. ウィジェット（ダッシュボードカード）
+
+- `--surface` 背景、16px 角丸。ヒーローメトリクス：大きな Doto/Space Mono、左揃え
+- 単位：`--label` サイズ、隣接。カテゴリ：全大文字 Space Mono 左上
+- 計器ゲージ：コンパス、温度計、ダイヤルのモチーフ
+
+---
+
+## 14. オーバーレイ & レイヤリング
+
+影なし。バックグラウンドコントラストとボーダーによるレイヤリング。
+
+- **モーダル：** バックドロップ `rgba(0,0,0,0.8)`、ダイアログ `--surface` + `1px solid --border-visible` + 16px 角丸、中央最大 480px。閉じる：右上の `[ X ]` ゴーストボタン。
+- **ボトムシート：** `--surface`、中央の 2px ハンドルバー、16px 上部角丸、ドラッグで閉じる。全ページシート：タイトル中央 + 右に閉じるボタン、`--text-secondary` 見出しのセクション。
+- **ドロップダウン：** `--surface-raised`、`1px solid --border-visible` 8px 角丸、44px アイテム。選択済み：左 2px アクセントバー。影なし。
+- **トースト：** なし。インラインステータステキストを使用：`[SAVED]`、`[ERROR: ...]`。Space Mono、`--caption`、トリガーの近く。
+
+---
+
+## 15. 状態パターン
+
+- **エラー：** 入力ボーダー → `--accent` + 下部メッセージ。フォームレベル：`1px solid --accent` のサマリーボックス。インライン：`[ERROR]` プレフィックス。赤いバックグラウンドやアラートバナーは使用しない。
+- **空状態：** 中央揃え、96px+ パディング。見出し `--text-secondary`、1文の説明 `--text-disabled`。オプションのドットマトリックスイラスト。マスコットなし。
+- **ローディング：** セグメント式スピナー（ハードウェアスタイル）、またはセグメント式バー + パーセンテージ。スケルトンなし — `[LOADING]` ブラケットテキストを使用。
+- **無効：** 不透明度 0.4 または `--text-disabled`。ボーダーは `--border` にフェード。
